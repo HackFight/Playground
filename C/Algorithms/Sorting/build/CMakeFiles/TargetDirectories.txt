@@ -1,0 +1,3 @@
+/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles/GaslightSort.dir
+/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles/edit_cache.dir
+/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles/rebuild_cache.dir

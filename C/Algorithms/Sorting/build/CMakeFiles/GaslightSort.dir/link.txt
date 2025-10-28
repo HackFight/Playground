@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/GaslightSort.dir/link.d CMakeFiles/GaslightSort.dir/gaslight.c.o CMakeFiles/GaslightSort.dir/gaslightTest.c.o -o GaslightSort

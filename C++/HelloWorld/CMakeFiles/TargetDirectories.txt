@@ -1,0 +1,3 @@
+/home/alyx/Documents/Dev/C++/HelloWorld/CMakeFiles/HelloWorld.dir
+/home/alyx/Documents/Dev/C++/HelloWorld/CMakeFiles/edit_cache.dir
+/home/alyx/Documents/Dev/C++/HelloWorld/CMakeFiles/rebuild_cache.dir

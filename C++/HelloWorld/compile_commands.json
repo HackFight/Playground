@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/alyx/Documents/Dev/C++/HelloWorld",
+  "command": "/usr/bin/c++  -I/home/alyx/Documents/Dev/C++/HelloWorld/include  -o CMakeFiles/HelloWorld.dir/src/HelloWorld.cpp.o -c /home/alyx/Documents/Dev/C++/HelloWorld/src/HelloWorld.cpp",
+  "file": "/home/alyx/Documents/Dev/C++/HelloWorld/src/HelloWorld.cpp",
+  "output": "CMakeFiles/HelloWorld.dir/src/HelloWorld.cpp.o"
+},
+{
+  "directory": "/home/alyx/Documents/Dev/C++/HelloWorld",
+  "command": "/usr/bin/c++  -I/home/alyx/Documents/Dev/C++/HelloWorld/include  -o CMakeFiles/HelloWorld.dir/src/VeryUsefulPrint.cpp.o -c /home/alyx/Documents/Dev/C++/HelloWorld/src/VeryUsefulPrint.cpp",
+  "file": "/home/alyx/Documents/Dev/C++/HelloWorld/src/VeryUsefulPrint.cpp",
+  "output": "CMakeFiles/HelloWorld.dir/src/VeryUsefulPrint.cpp.o"
+}
+]

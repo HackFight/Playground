@@ -1,0 +1,3 @@
+/home/alyx/Documents/Dev/C/HelloWorld/build/CMakeFiles/executable.dir
+/home/alyx/Documents/Dev/C/HelloWorld/build/CMakeFiles/edit_cache.dir
+/home/alyx/Documents/Dev/C/HelloWorld/build/CMakeFiles/rebuild_cache.dir
