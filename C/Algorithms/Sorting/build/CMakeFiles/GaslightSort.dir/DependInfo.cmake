@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslight.c" "CMakeFiles/GaslightSort.dir/gaslight.c.o" "gcc" "CMakeFiles/GaslightSort.dir/gaslight.c.o.d"
-  "/home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c" "CMakeFiles/GaslightSort.dir/gaslightTest.c.o" "gcc" "CMakeFiles/GaslightSort.dir/gaslightTest.c.o.d"
+  "/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslight.c" "CMakeFiles/GaslightSort.dir/gaslight.c.o" "gcc" "CMakeFiles/GaslightSort.dir/gaslight.c.o.d"
+  "/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c" "CMakeFiles/GaslightSort.dir/gaslightTest.c.o" "gcc" "CMakeFiles/GaslightSort.dir/gaslightTest.c.o.d"
   "" "GaslightSort" "gcc" "CMakeFiles/GaslightSort.dir/link.d"
   )
 

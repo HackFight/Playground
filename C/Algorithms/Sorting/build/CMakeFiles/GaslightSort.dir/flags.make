@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/alyx/Documents/Dev/C/Algorithms/Sorting/include
+C_INCLUDES = -I/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/include
 
 C_FLAGS = 
 

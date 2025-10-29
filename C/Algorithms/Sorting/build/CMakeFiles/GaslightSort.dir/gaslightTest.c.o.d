@@ -1,5 +1,5 @@
 CMakeFiles/GaslightSort.dir/gaslightTest.c.o: \
- /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c \
+ /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c \
  /usr/include/stdc-predef.h /usr/include/stdio.h \
  /usr/include/bits/libc-header-start.h /usr/include/features.h \
  /usr/include/features-time64.h /usr/include/bits/wordsize.h \
@@ -32,4 +32,4 @@ CMakeFiles/GaslightSort.dir/gaslightTest.c.o: \
  /usr/include/bits/atomic_wide_counter.h /usr/include/bits/struct_mutex.h \
  /usr/include/bits/struct_rwlock.h /usr/include/alloca.h \
  /usr/include/bits/stdlib-float.h \
- /home/alyx/Documents/Dev/C/Algorithms/Sorting/include/gaslight.h
+ /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/include/gaslight.h

@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/AlwaysHasBeenSort.dir/link.d CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeen.c.o CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeenTest.c.o -o AlwaysHasBeenSort

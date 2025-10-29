@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting
+CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting/build
+CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles /home/alyx/Documents/Dev/C/Algorithms/Sorting/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -128,6 +128,67 @@ GaslightSort: cmake_check_build_system
 GaslightSort/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GaslightSort.dir/build.make CMakeFiles/GaslightSort.dir/build
 .PHONY : GaslightSort/fast
+
+#=============================================================================
+# Target rules for targets named AlwaysHasBeenSort
+
+# Build rule for target.
+AlwaysHasBeenSort: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 AlwaysHasBeenSort
+.PHONY : AlwaysHasBeenSort
+
+# fast build rule for target.
+AlwaysHasBeenSort/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/build
+.PHONY : AlwaysHasBeenSort/fast
+
+alwaysHasBeen.o: alwaysHasBeen.c.o
+.PHONY : alwaysHasBeen.o
+
+# target to build an object file
+alwaysHasBeen.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeen.c.o
+.PHONY : alwaysHasBeen.c.o
+
+alwaysHasBeen.i: alwaysHasBeen.c.i
+.PHONY : alwaysHasBeen.i
+
+# target to preprocess a source file
+alwaysHasBeen.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeen.c.i
+.PHONY : alwaysHasBeen.c.i
+
+alwaysHasBeen.s: alwaysHasBeen.c.s
+.PHONY : alwaysHasBeen.s
+
+# target to generate assembly for a file
+alwaysHasBeen.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeen.c.s
+.PHONY : alwaysHasBeen.c.s
+
+alwaysHasBeenTest.o: alwaysHasBeenTest.c.o
+.PHONY : alwaysHasBeenTest.o
+
+# target to build an object file
+alwaysHasBeenTest.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeenTest.c.o
+.PHONY : alwaysHasBeenTest.c.o
+
+alwaysHasBeenTest.i: alwaysHasBeenTest.c.i
+.PHONY : alwaysHasBeenTest.i
+
+# target to preprocess a source file
+alwaysHasBeenTest.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeenTest.c.i
+.PHONY : alwaysHasBeenTest.c.i
+
+alwaysHasBeenTest.s: alwaysHasBeenTest.c.s
+.PHONY : alwaysHasBeenTest.s
+
+# target to generate assembly for a file
+alwaysHasBeenTest.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/alwaysHasBeenTest.c.s
+.PHONY : alwaysHasBeenTest.c.s
 
 gaslight.o: gaslight.c.o
 .PHONY : gaslight.o
@@ -185,7 +246,14 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... AlwaysHasBeenSort"
 	@echo "... GaslightSort"
+	@echo "... alwaysHasBeen.o"
+	@echo "... alwaysHasBeen.i"
+	@echo "... alwaysHasBeen.s"
+	@echo "... alwaysHasBeenTest.o"
+	@echo "... alwaysHasBeenTest.i"
+	@echo "... alwaysHasBeenTest.s"
 	@echo "... gaslight.o"
 	@echo "... gaslight.i"
 	@echo "... gaslight.s"

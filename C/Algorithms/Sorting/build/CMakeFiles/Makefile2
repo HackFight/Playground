@@ -54,20 +54,22 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting
+CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting/build
+CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build
 
 #=============================================================================
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
 all: CMakeFiles/GaslightSort.dir/all
+all: CMakeFiles/AlwaysHasBeenSort.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/GaslightSort.dir/codegen
+codegen: CMakeFiles/AlwaysHasBeenSort.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -76,6 +78,7 @@ preinstall:
 
 # The main recursive "clean" target.
 clean: CMakeFiles/GaslightSort.dir/clean
+clean: CMakeFiles/AlwaysHasBeenSort.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -85,14 +88,14 @@ clean: CMakeFiles/GaslightSort.dir/clean
 CMakeFiles/GaslightSort.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GaslightSort.dir/build.make CMakeFiles/GaslightSort.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GaslightSort.dir/build.make CMakeFiles/GaslightSort.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles --progress-num=1,2,3 "Built target GaslightSort"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=4,5,6 "Built target GaslightSort"
 .PHONY : CMakeFiles/GaslightSort.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/GaslightSort.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/GaslightSort.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles 0
 .PHONY : CMakeFiles/GaslightSort.dir/rule
 
 # Convenience name for target.
@@ -102,13 +105,45 @@ GaslightSort: CMakeFiles/GaslightSort.dir/rule
 # codegen rule for target.
 CMakeFiles/GaslightSort.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GaslightSort.dir/build.make CMakeFiles/GaslightSort.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target GaslightSort"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=4,5,6 "Finished codegen for target GaslightSort"
 .PHONY : CMakeFiles/GaslightSort.dir/codegen
 
 # clean rule for target.
 CMakeFiles/GaslightSort.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/GaslightSort.dir/build.make CMakeFiles/GaslightSort.dir/clean
 .PHONY : CMakeFiles/GaslightSort.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/AlwaysHasBeenSort.dir
+
+# All Build rule for target.
+CMakeFiles/AlwaysHasBeenSort.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=1,2,3 "Built target AlwaysHasBeenSort"
+.PHONY : CMakeFiles/AlwaysHasBeenSort.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/AlwaysHasBeenSort.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/AlwaysHasBeenSort.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles 0
+.PHONY : CMakeFiles/AlwaysHasBeenSort.dir/rule
+
+# Convenience name for target.
+AlwaysHasBeenSort: CMakeFiles/AlwaysHasBeenSort.dir/rule
+.PHONY : AlwaysHasBeenSort
+
+# codegen rule for target.
+CMakeFiles/AlwaysHasBeenSort.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target AlwaysHasBeenSort"
+.PHONY : CMakeFiles/AlwaysHasBeenSort.dir/codegen
+
+# clean rule for target.
+CMakeFiles/AlwaysHasBeenSort.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AlwaysHasBeenSort.dir/build.make CMakeFiles/AlwaysHasBeenSort.dir/clean
+.PHONY : CMakeFiles/AlwaysHasBeenSort.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

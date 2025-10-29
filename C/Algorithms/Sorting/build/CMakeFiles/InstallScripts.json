@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/cmake_install.cmake"
+		"/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

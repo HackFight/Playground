@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting
+CMAKE_SOURCE_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/C/Algorithms/Sorting/build
+CMAKE_BINARY_DIR = /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/GaslightSort.dir/depend.make
@@ -73,32 +73,32 @@ CMakeFiles/GaslightSort.dir/codegen:
 .PHONY : CMakeFiles/GaslightSort.dir/codegen
 
 CMakeFiles/GaslightSort.dir/gaslight.c.o: CMakeFiles/GaslightSort.dir/flags.make
-CMakeFiles/GaslightSort.dir/gaslight.c.o: /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslight.c
+CMakeFiles/GaslightSort.dir/gaslight.c.o: /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslight.c
 CMakeFiles/GaslightSort.dir/gaslight.c.o: CMakeFiles/GaslightSort.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/GaslightSort.dir/gaslight.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/GaslightSort.dir/gaslight.c.o -MF CMakeFiles/GaslightSort.dir/gaslight.c.o.d -o CMakeFiles/GaslightSort.dir/gaslight.c.o -c /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslight.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/GaslightSort.dir/gaslight.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/GaslightSort.dir/gaslight.c.o -MF CMakeFiles/GaslightSort.dir/gaslight.c.o.d -o CMakeFiles/GaslightSort.dir/gaslight.c.o -c /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslight.c
 
 CMakeFiles/GaslightSort.dir/gaslight.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/GaslightSort.dir/gaslight.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslight.c > CMakeFiles/GaslightSort.dir/gaslight.c.i
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslight.c > CMakeFiles/GaslightSort.dir/gaslight.c.i
 
 CMakeFiles/GaslightSort.dir/gaslight.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/GaslightSort.dir/gaslight.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslight.c -o CMakeFiles/GaslightSort.dir/gaslight.c.s
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslight.c -o CMakeFiles/GaslightSort.dir/gaslight.c.s
 
 CMakeFiles/GaslightSort.dir/gaslightTest.c.o: CMakeFiles/GaslightSort.dir/flags.make
-CMakeFiles/GaslightSort.dir/gaslightTest.c.o: /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c
+CMakeFiles/GaslightSort.dir/gaslightTest.c.o: /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c
 CMakeFiles/GaslightSort.dir/gaslightTest.c.o: CMakeFiles/GaslightSort.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/GaslightSort.dir/gaslightTest.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/GaslightSort.dir/gaslightTest.c.o -MF CMakeFiles/GaslightSort.dir/gaslightTest.c.o.d -o CMakeFiles/GaslightSort.dir/gaslightTest.c.o -c /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/GaslightSort.dir/gaslightTest.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/GaslightSort.dir/gaslightTest.c.o -MF CMakeFiles/GaslightSort.dir/gaslightTest.c.o.d -o CMakeFiles/GaslightSort.dir/gaslightTest.c.o -c /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c
 
 CMakeFiles/GaslightSort.dir/gaslightTest.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/GaslightSort.dir/gaslightTest.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c > CMakeFiles/GaslightSort.dir/gaslightTest.c.i
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c > CMakeFiles/GaslightSort.dir/gaslightTest.c.i
 
 CMakeFiles/GaslightSort.dir/gaslightTest.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/GaslightSort.dir/gaslightTest.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alyx/Documents/Dev/C/Algorithms/Sorting/gaslightTest.c -o CMakeFiles/GaslightSort.dir/gaslightTest.c.s
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/gaslightTest.c -o CMakeFiles/GaslightSort.dir/gaslightTest.c.s
 
 # Object files for target GaslightSort
 GaslightSort_OBJECTS = \
@@ -113,7 +113,7 @@ GaslightSort: CMakeFiles/GaslightSort.dir/gaslightTest.c.o
 GaslightSort: CMakeFiles/GaslightSort.dir/build.make
 GaslightSort: CMakeFiles/GaslightSort.dir/compiler_depend.ts
 GaslightSort: CMakeFiles/GaslightSort.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C executable GaslightSort"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C executable GaslightSort"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/GaslightSort.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -125,6 +125,6 @@ CMakeFiles/GaslightSort.dir/clean:
 .PHONY : CMakeFiles/GaslightSort.dir/clean
 
 CMakeFiles/GaslightSort.dir/depend:
-	cd /home/alyx/Documents/Dev/C/Algorithms/Sorting/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alyx/Documents/Dev/C/Algorithms/Sorting /home/alyx/Documents/Dev/C/Algorithms/Sorting /home/alyx/Documents/Dev/C/Algorithms/Sorting/build /home/alyx/Documents/Dev/C/Algorithms/Sorting/build /home/alyx/Documents/Dev/C/Algorithms/Sorting/build/CMakeFiles/GaslightSort.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build /home/alyx/Documents/Dev/Playground/C/Algorithms/Sorting/build/CMakeFiles/GaslightSort.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/GaslightSort.dir/depend
 
